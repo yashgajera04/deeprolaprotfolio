@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNTY2NzA5NzY3MDA0NDQwNTYwMSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzU2NmZjZTdmMTkwOTcyMjhfaW5kZXguaHRtbC03MzQifSwiZXhwIjoxNzg2OTg5MDY3LCJpYXQiOjE3ODY5ODU0NjcsImFsZyI6IlJTMjU2In0.XHo9cgB5tRwh7RXoEOfLwdRdGCtHEZ2kNV88sbUOOnWrA8LCdGMp_perxJ110wxIt6VdfWr_whhdmHXzvDqa7olLo9cqZGyqEo33iJYL5FPxrzmDU8Mx_ok_WBuVCscqHJN6skDlZD1J1MuT0vLP3_MY2CCQlZxeHEem8Z_2aDgHCQFUtnENkHc8BFSlD55Hyh6-ODTovV-KpTp6P8tSjOI8_VWgHhmjL5sEyAfsJVunK0jf4U36OnMY9y1-4ABLflttArLx0DkepmUBW-u0yh6LyyInoud32RS6D1SQa60803omz1bBeJ8w3XTad7RMIqBQ8NKUcFw8vxyPN1314A","c_566fce7f19097228_index.html-734")</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){var c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){var b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){let [c,,e]=ia.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;var c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){var d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){var d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function ua(a,b){return t(function*(){var d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){var d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield wa(a,b);e=yield B(e);var f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;let c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){var b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.g=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.h="";var l=0,t=null,r=null,q=[],F=new TextEncoder,G=new TextDecoder;
+c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*16|0;return(f===
+"x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;(g=t)==null||g.postMessage(a)}};
+Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep C. Rola - Visual Content Creator &amp; UI/UX Designer</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- JSZip Library for ZIP Export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            green: '#00FF66',
+                            dark: '#0A0C10',
+                            card: '#121620',
+                            accent: '#181E2C',
+                            border: '#222A3E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Syne', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0A0C10;
+            color: #E2E8F0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-heading {
+            font-family: 'Syne', sans-serif;
+        }
+
+        .glass-panel {
+            background: rgba(18, 22, 32, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-panel-hover:hover {
+            border-color: rgba(0, 255, 102, 0.4);
+            box-shadow: 0 0 25px rgba(0, 255, 102, 0.15);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0C10;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1F293D;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00FF66;
+        }
+
+        /* Before/After Color Grading Comparison Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            touch-action: none;
+            cursor: ew-resize;
+        }
+        .ba-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: 50%;
+            overflow: hidden;
+            z-index: 10;
+            border-right: 2px solid #00FF66;
+            pointer-events: none;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 2px;
+            background-color: #00FF66;
+            z-index: 20;
+        }
+
+        .pulse-glow {
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.3);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Plus Jakarta Sans, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.-inset-1{inset:-0.25rem}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.-left-4{left:-1rem}.-left-\[31px\]{left:-31px}.-right-24{right:-6rem}.-top-24{top:-6rem}.bottom-0{bottom:0px}.bottom-6{bottom:1.5rem}.left-0{left:0px}.left-10{left:2.5rem}.left-4{left:1rem}.right-0{right:0px}.right-10{right:2.5rem}.right-3{right:0.75rem}.right-4{right:1rem}.right-5{right:1.25rem}.right-6{right:1.5rem}.top-0{top:0px}.top-1\.5{top:0.375rem}.top-1\/2{top:50%}.top-1\/3{top:33.333333%}.top-1\/4{top:25%}.top-3{top:0.75rem}.top-4{top:1rem}.top-5{top:1.25rem}.left-3{left:0.75rem}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-4{margin-left:1rem}.mr-1{margin-right:0.25rem}.mt-1{margin-top:0.25rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[4\/5\]{aspect-ratio:4/5}.aspect-video{aspect-ratio:16 / 9}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:0.5rem}.h-20{height:5rem}.h-4{height:1rem}.h-64{height:16rem}.h-80{height:20rem}.h-9{height:2.25rem}.h-96{height:24rem}.h-\[320px\]{height:320px}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:0.5rem}.w-4{width:1rem}.w-64{width:16rem}.w-80{width:20rem}.w-9{width:2.25rem}.w-96{width:24rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.max-w-\[180px\]{max-width:180px}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-20{--tw-translate-y:5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-10{gap:2.5rem}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-1{gap:0.25rem}.space-y-10 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0 / var(--tw-border-opacity, 1))}.border-black\/20{border-color:rgb(0 0 0 / 0.2)}.border-brand-green\/30{border-color:rgb(0 255 102 / 0.3)}.border-brand-green\/40{border-color:rgb(0 255 102 / 0.4)}.border-brand-green\/50{border-color:rgb(0 255 102 / 0.5)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-white\/5{border-color:rgb(255 255 255 / 0.05)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-blue-900\/40{background-color:rgb(30 58 138 / 0.4)}.bg-brand-accent{--tw-bg-opacity:1;background-color:rgb(24 30 44 / var(--tw-bg-opacity, 1))}.bg-brand-accent\/30{background-color:rgb(24 30 44 / 0.3)}.bg-brand-border{--tw-bg-opacity:1;background-color:rgb(34 42 62 / var(--tw-bg-opacity, 1))}.bg-brand-card{--tw-bg-opacity:1;background-color:rgb(18 22 32 / var(--tw-bg-opacity, 1))}.bg-brand-card\/40{background-color:rgb(18 22 32 / 0.4)}.bg-brand-card\/50{background-color:rgb(18 22 32 / 0.5)}.bg-brand-green{--tw-bg-opacity:1;background-color:rgb(0 255 102 / var(--tw-bg-opacity, 1))}.bg-brand-green\/10{background-color:rgb(0 255 102 / 0.1)}.bg-brand-green\/20{background-color:rgb(0 255 102 / 0.2)}.bg-emerald-600\/10{background-color:rgb(5 150 105 / 0.1)}.bg-indigo-900\/40{background-color:rgb(49 46 129 / 0.4)}.bg-pink-900\/40{background-color:rgb(131 24 67 / 0.4)}.bg-purple-900\/40{background-color:rgb(88 28 135 / 0.4)}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-black\/90{--tw-gradient-from:rgb(0 0 0 / 0.9) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-brand-green{--tw-gradient-from:#00FF66 var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 255 102 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-600{--tw-gradient-from:#9333ea var(--tw-gradient-from-position);--tw-gradient-to:rgb(147 51 234 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-black\/50{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(0 0 0 / 0.5) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-emerald-400{--tw-gradient-to:rgb(52 211 153 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #34d399 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-emerald-500{--tw-gradient-to:#10b981 var(--tw-gradient-to-position)}.to-pink-600{--tw-gradient-to:#db2777 var(--tw-gradient-to-position)}.to-teal-300{--tw-gradient-to:#5eead4 var(--tw-gradient-to-position)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.object-top{object-position:top}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.pb-20{padding-bottom:5rem}.pl-6{padding-left:1.5rem}.pt-2{padding-top:0.5rem}.pt-32{padding-top:8rem}.pt-4{padding-top:1rem}.pt-8{padding-top:2rem}.pb-5{padding-bottom:1.25rem}.pt-0{padding-top:0px}.pt-3{padding-top:0.75rem}.text-left{text-align:left}.text-center{text-align:center}.font-heading{font-family:Syne, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.leading-snug{line-height:1.375}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-brand-green{--tw-text-opacity:1;color:rgb(0 255 102 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-pink-400{--tw-text-opacity:1;color:rgb(244 114 182 / var(--tw-text-opacity, 1))}.text-purple-400{--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-30{opacity:0.3}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-brand-green\/20{--tw-shadow-color:rgb(0 255 102 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-black{--tw-ring-opacity:1;--tw-ring-color:rgb(0 0 0 / var(--tw-ring-opacity, 1))}.blur{--tw-blur:blur(8px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.blur-2xl{--tw-blur:blur(40px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.selection\:bg-brand-green *::selection{--tw-bg-opacity:1;background-color:rgb(0 255 102 / var(--tw-bg-opacity, 1))}.selection\:text-black *::selection{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.selection\:bg-brand-green::selection{--tw-bg-opacity:1;background-color:rgb(0 255 102 / var(--tw-bg-opacity, 1))}.selection\:text-black::selection{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.file\:mr-3::file-selector-button{margin-right:0.75rem}.file\:rounded-lg::file-selector-button{border-radius:0.5rem}.file\:border-0::file-selector-button{border-width:0px}.file\:bg-brand-green::file-selector-button{--tw-bg-opacity:1;background-color:rgb(0 255 102 / var(--tw-bg-opacity, 1))}.file\:px-3::file-selector-button{padding-left:0.75rem;padding-right:0.75rem}.file\:py-1::file-selector-button{padding-top:0.25rem;padding-bottom:0.25rem}.file\:text-xs::file-selector-button{font-size:0.75rem;line-height:1rem}.file\:text-black::file-selector-button{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-brand-green\/30:hover{border-color:rgb(0 255 102 / 0.3)}.hover\:border-brand-green\/40:hover{border-color:rgb(0 255 102 / 0.4)}.hover\:border-brand-green\/50:hover{border-color:rgb(0 255 102 / 0.5)}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-border:hover{--tw-bg-opacity:1;background-color:rgb(34 42 62 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-green\/30:hover{background-color:rgb(0 255 102 / 0.3)}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:text-brand-green:hover{--tw-text-opacity:1;color:rgb(0 255 102 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-90:hover{opacity:0.9}.focus\:border-brand-green:focus{--tw-border-opacity:1;border-color:rgb(0 255 102 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:border-brand-green\/30{border-color:rgb(0 255 102 / 0.3)}.group:hover .group-hover\:bg-brand-green{--tw-bg-opacity:1;background-color:rgb(0 255 102 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-brand-green{--tw-text-opacity:1;color:rgb(0 255 102 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:h-\[460px\]{height:460px}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-12{padding:3rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:col-span-5{grid-column:span 5 / span 5}.md\:col-span-7{grid-column:span 7 / span 7}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="antialiased selection:bg-brand-green selection:text-black">
+
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-brand-green text-black font-heading font-extrabold flex items-center justify-center text-lg shadow-lg shadow-brand-green/20 group-hover:scale-105 transition-transform">
+                    D
+                </div>
+                <div>
+                    <span class="font-heading font-bold text-lg tracking-wider text-white block leading-none">DEEP C. ROLA</span>
+                    <span class="text-[10px] text-brand-green font-semibold tracking-widest uppercase">Visual Creator</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#about" class="hover:text-brand-green transition-colors">About</a>
+                <a href="#services" class="hover:text-brand-green transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-brand-green transition-colors">Portfolio</a>
+                <a href="#color-grading" class="hover:text-brand-green transition-colors">Color Grading</a>
+                <a href="#youtube" class="hover:text-brand-green transition-colors">YouTube</a>
+                <a href="#experience" class="hover:text-brand-green transition-colors">Experience</a>
+                <a href="#contact" class="hover:text-brand-green transition-colors">Contact</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="hidden md:flex items-center gap-3">
+                <button onclick="openAddModal()" class="px-4 py-2 rounded-xl bg-brand-accent hover:bg-brand-border text-brand-green border border-brand-green/30 text-xs font-semibold flex items-center gap-2 transition-all">
+                    <i class="fa-solid fa-plus"></i> Add Project
+                </button>
+                <a href="mailto:roladeep2@gmail.com?subject=Hire%20Me%20-%20Deep%20C.%20Rola" target="_self" class="px-5 py-2.5 rounded-xl bg-brand-green text-black font-bold text-xs hover:bg-emerald-400 transition-all shadow-lg shadow-brand-green/20">
+                    Hire Me
+                </a>
+            </div>
+
+            <!-- Mobile Menu Trigger -->
+            <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden text-gray-300 text-xl p-2 focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Nav -->
+        <div id="mobile-menu" class="hidden md:hidden glass-panel border-b border-white/10 px-4 py-6 space-y-4 text-center text-sm font-medium">
+            <a href="#about" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">About</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">Services</a>
+            <a href="#portfolio" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">Portfolio</a>
+            <a href="#color-grading" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">Color Grading</a>
+            <a href="#youtube" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">YouTube</a>
+            <a href="#experience" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">Experience</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block text-gray-300 hover:text-brand-green py-1">Contact</a>
+            <div class="pt-4 flex flex-col gap-2">
+                <button onclick="toggleMobileMenu(); openAddModal();" class="w-full py-2.5 rounded-xl bg-brand-accent text-brand-green border border-brand-green/30 font-semibold text-xs">
+                    <i class="fa-solid fa-plus mr-1"></i> Add Project
+                </button>
+                <a href="mailto:roladeep2@gmail.com?subject=Hire%20Me%20-%20Deep%20C.%20Rola" target="_self" class="w-full py-2.5 rounded-xl bg-brand-green text-black font-bold text-xs">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="pt-32 pb-20 relative overflow-hidden">
+        <div class="absolute top-1/4 left-10 w-96 h-96 bg-brand-green/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/3 right-10 w-80 h-80 bg-emerald-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+                
+                <!-- Bio Left -->
+                <div class="md:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-green/10 border border-brand-green/30 text-brand-green text-xs font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-green animate-ping"></span>
+                        Available for Freelance &amp; Full-time Roles
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl font-heading font-extrabold text-white leading-tight">
+                        Transforming Ideas into <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-green via-emerald-400 to-teal-300">Visual Stories</span>
+                    </h1>
+
+                    <p class="text-gray-400 text-base sm:text-lg leading-relaxed">
+                        Creative visual storyteller specializing in engaging content that connects brands with their audiences. Expertise spans high-impact video editing, motion graphics, poster design, and intuitive UI/UX design.
+                    </p>
+
+                    <!-- Contact Quick Info -->
+                    <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-gray-300 pt-2">
+                        <a href="tel:+916352004899" class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-card border border-white/10 hover:border-brand-green/50 transition-colors">
+                            <i class="fa-solid fa-phone text-brand-green"></i> +91 6352004899
+                        </a>
+                        <a href="mailto:roladeep2@gmail.com?subject=Hello%20-%20Deep%20C.%20Rola" target="_self" class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-card border border-white/10 hover:border-brand-green/50 transition-colors">
+                            <i class="fa-solid fa-envelope text-brand-green"></i> roladeep2@gmail.com
+                        </a>
+                        <span class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-card border border-white/10 text-gray-400">
+                            <i class="fa-solid fa-location-dot text-brand-green"></i> Rajkot, Gujarat
+                        </span>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="https://www.instagram.com/rdedits_official?igsh=MWR3djhpMWVzMjhxaQ%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold text-xs flex items-center gap-2 shadow-lg hover:opacity-90 transition-opacity">
+                            <i class="fa-brands fa-instagram text-base"></i> Instagram (@rdedits_official)
+                        </a>
+                        <a href="https://www.behance.net/gallery/248704929/social-media-post" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-blue-600 text-white font-semibold text-xs flex items-center gap-2 shadow-lg hover:bg-blue-500 transition-colors">
+                            <i class="fa-brands fa-behance text-base"></i> Behance Portfolio
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-brand-green to-emerald-500 rounded-3xl blur opacity-30"></div>
+                        
+                        <div class="relative glass-panel rounded-3xl p-4 border border-brand-green/30">
+                            <div class="overflow-hidden rounded-2xl bg-brand-accent aspect-[4/5] relative flex items-center justify-center">
+                                <img id="profile-hero-img" src="profile.jfif" alt="Deep C. Rola Portrait" class="w-full h-full object-cover">
+
+                                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-5">
+                                    <h3 class="text-white font-heading font-bold text-xl">Deep C. Rola</h3>
+                                    <p class="text-brand-green text-sm font-medium">Visual Content Creator &amp; Designer</p>
+                                    <p class="text-xs text-gray-300 mt-1"><i class="fa-solid fa-location-dot text-brand-green mr-1"></i> Rajkot, Gujarat, India</p>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-3 gap-2 mt-4 pt-2 border-t border-white/10 text-center">
+                                <div>
+                                    <span class="block font-heading font-bold text-lg text-white">3+</span>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Years Exp</span>
+                                </div>
+                                <div>
+                                    <span class="block font-heading font-bold text-lg text-brand-green">100+</span>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Edits Done</span>
+                                </div>
+                                <div>
+                                    <span class="block font-heading font-bold text-lg text-white">100%</span>
+                                    <span class="text-[10px] text-gray-400 uppercase tracking-wider">Client Rate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-brand-card/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-xs font-semibold text-gray-400 uppercase tracking-widest mb-6">Production Suite &amp; Tools</p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                
+                <div class="glass-panel p-4 rounded-2xl flex items-center gap-3 border border-white/5 hover:border-brand-green/30 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-purple-900/40 text-purple-400 flex items-center justify-center font-bold text-lg">Pr</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-white">Premiere Pro</h4>
+                        <p class="text-[10px] text-gray-400">Video Editing</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-2xl flex items-center gap-3 border border-white/5 hover:border-brand-green/30 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-900/40 text-indigo-400 flex items-center justify-center font-bold text-lg">Ae</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-white">After Effects</h4>
+                        <p class="text-[10px] text-gray-400">Motion VFX</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-2xl flex items-center gap-3 border border-white/5 hover:border-brand-green/30 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-black text-white border border-white/20 flex items-center justify-center font-bold text-sm">Cap</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-white">CapCut Pro</h4>
+                        <p class="text-[10px] text-gray-400">Short-Form Reels</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-2xl flex items-center gap-3 border border-white/5 hover:border-brand-green/30 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-pink-900/40 text-pink-400 flex items-center justify-center font-bold text-sm"><i class="fa-brands fa-figma"></i></div>
+                    <div>
+                        <h4 class="text-xs font-bold text-white">Figma</h4>
+                        <p class="text-[10px] text-gray-400">UI/UX Design</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-4 rounded-2xl flex items-center gap-3 border border-white/5 hover:border-brand-green/30 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-blue-900/40 text-blue-400 flex items-center justify-center font-bold text-lg">Ps</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-white">Photoshop</h4>
+                        <p class="text-[10px] text-gray-400">Posters &amp; Graphics</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs font-bold text-brand-green uppercase tracking-widest block mb-2">What I Offer</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white">Core Services &amp; Creative Solutions</h2>
+                <p class="text-gray-400 text-sm mt-3">Combining technical editing precision with visual design principles to produce high-performing media.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-panel p-6 rounded-3xl border border-white/5 glass-panel-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-green/10 text-brand-green flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-white mb-2">Videography</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">High-definition raw footage capture, commercial shoots, event coverage, and multi-cam setup guidance.</p>
+                </div>
+
+                <div class="glass-panel p-6 rounded-3xl border border-white/5 glass-panel-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-green/10 text-brand-green flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-film"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-white mb-2">Video Editing &amp; Reels</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Pacing, sound design, jump cuts, viral Instagram Reels / YouTube Shorts, and seamless motion transitions.</p>
+                </div>
+
+                <div class="glass-panel p-6 rounded-3xl border border-white/5 glass-panel-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-green/10 text-brand-green flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-white mb-2">Graphic Design</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">High-CTR YouTube thumbnails, social media promotional banners, branding assets, and vector art.</p>
+                </div>
+
+                <div class="glass-panel p-6 rounded-3xl border border-white/5 glass-panel-hover transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-green/10 text-brand-green flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-white mb-2">UI/UX Design</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">User flow mapping, wireframing, modern dark-mode app screens, landing pages, and interactive Figma prototypes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 bg-brand-accent/30 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-bold text-brand-green uppercase tracking-widest block mb-2">Portfolio Directory</span>
+                    <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white">Featured Projects &amp; Assets</h2>
+                </div>
+
+                <!-- Category Filter Controls -->
+                <div class="flex flex-wrap items-center gap-2 bg-brand-card p-1.5 rounded-2xl border border-white/10">
+                    <button onclick="renderPortfolio('all')" id="btn-all" class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold transition-all bg-brand-green text-black">
+                        All Works
+                    </button>
+                    <button onclick="renderPortfolio('video')" id="btn-video" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold text-gray-400 hover:text-white transition-all">
+                        <i class="fa-solid fa-film mr-1"></i> Video Editing
+                    </button>
+                    <button onclick="renderPortfolio('graphics')" id="btn-graphics" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold text-gray-400 hover:text-white transition-all">
+                        <i class="fa-solid fa-palette mr-1"></i> Graphic Design
+                    </button>
+                    <button onclick="renderPortfolio('uiux')" id="btn-uiux" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold text-gray-400 hover:text-white transition-all">
+                        <i class="fa-solid fa-mobile-screen mr-1"></i> UI/UX Design
+                    </button>
+                </div>
+            </div>
+
+            <!-- Portfolio Cards Grid -->
+            <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"><div class="glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('p1')">
+                            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Cyberpunk Motion Graphics &amp; Reel Edit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22450%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23121620%22%2F%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22225%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%2300FF66%22%20stroke-width%3D%222%22%20opacity%3D%220.2%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22220%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ECyberpunk%20Motion%20Graph...%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%2300FF66%22%20text-anchor%3D%22middle%22%3EAfter%20Effects%2C%20Premiere%20Pro%3C%2Ftext%3E%3C%2Fsvg%3E';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-film"></i> Video Edit
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">Cyberpunk Motion Graphics &amp; Reel Edit</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">Fast-paced promo video utilizing kinetic typography, glitch transitions, multi-layer SFX, and heavy neon color grading.</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> After Effects, Premiere Pro</span>
+                        <button onclick="viewProjectDetails('p1')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div><div class="glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('p2')">
+                            <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="E-Commerce Fashion App (UI/UX Case Study)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22450%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231E1B2E%22%2F%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22225%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23EC4899%22%20stroke-width%3D%222%22%20opacity%3D%220.2%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22220%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EE-Commerce%20Fashion%20App...%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23EC4899%22%20text-anchor%3D%22middle%22%3EFigma%2C%20Mobile%20Design%3C%2Ftext%3E%3C%2Fsvg%3E';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-mobile-screen"></i> UI/UX Case Study
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">E-Commerce Fashion App (UI/UX Case Study)</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">Mobile UI redesign aimed at simplifying product search navigation and decreasing checkout friction.</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> Figma, Mobile Design</span>
+                        <button onclick="viewProjectDetails('p2')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div><div class="glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('p3')">
+                            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Social Media Brand Poster Series" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22450%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23181E2C%22%2F%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22225%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%233B82F6%22%20stroke-width%3D%222%22%20opacity%3D%220.2%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22220%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ESocial%20Media%20Brand%20Pos...%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%233B82F6%22%20text-anchor%3D%22middle%22%3EPhotoshop%2C%20Illustrator%3C%2Ftext%3E%3C%2Fsvg%3E';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-palette"></i> Graphic Design
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">Social Media Brand Poster Series</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">High-engagement promotional posters built for Instagram campaigns featuring bold custom typography.</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> Photoshop, Illustrator</span>
+                        <button onclick="viewProjectDetails('p3')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div><div class="glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('p4')">
+                            <img src="https://images.unsplash.com/photo-1616469829941-c7200edec809?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="High-CTR YouTube Gaming Thumbnails" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22450%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23181E2C%22%2F%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22225%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%233B82F6%22%20stroke-width%3D%222%22%20opacity%3D%220.2%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22220%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EHigh-CTR%20YouTube%20Gamin...%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%233B82F6%22%20text-anchor%3D%22middle%22%3EPhotoshop%2C%20CapCut%20Pro%3C%2Ftext%3E%3C%2Fsvg%3E';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-palette"></i> Graphic Design
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">High-CTR YouTube Gaming Thumbnails</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">Vibrant thumbnail graphics designed with glowing neon character cutouts and bold contrast text.</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> Photoshop, CapCut Pro</span>
+                        <button onclick="viewProjectDetails('p4')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div><div class="glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('p5')">
+                            <img src="coloredit.png" alt="Cinematic Travel Vlog Color Grade" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22450%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23121620%22%2F%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22225%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%2300FF66%22%20stroke-width%3D%222%22%20opacity%3D%220.2%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22220%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ECinematic%20Travel%20Vlog%20...%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%2300FF66%22%20text-anchor%3D%22middle%22%3EPremiere%20Pro%2C%20DaVinci%20Resolve%3C%2Ftext%3E%3C%2Fsvg%3E';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-film"></i> Video Edit
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">Cinematic Travel Vlog Color Grade</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">Preserved natural skin tones while introducing cinematic teal-and-orange contrast for aerial landscape footage.</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> Premiere Pro, DaVinci Resolve</span>
+                        <button onclick="viewProjectDetails('p5')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div><div class="glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('p6')">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="SaaS Analytics Dashboard (UI/UX)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22450%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%231E1B2E%22%2F%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%22225%22%20r%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23EC4899%22%20stroke-width%3D%222%22%20opacity%3D%220.2%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22220%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3ESaaS%20Analytics%20Dashboa...%3C%2Ftext%3E%3Ctext%20x%3D%22400%22%20y%3D%22260%22%20font-family%3D%22sans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23EC4899%22%20text-anchor%3D%22middle%22%3EFigma%2C%20Web%20App%20UI%3C%2Ftext%3E%3C%2Fsvg%3E';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid fa-mobile-screen"></i> UI/UX Case Study
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">SaaS Analytics Dashboard (UI/UX)</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">Dark-themed web application dashboard with real-time interactive metric charts and modular layout widgets.</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> Figma, Web App UI</span>
+                        <button onclick="viewProjectDetails('p6')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div></div>
+        </div>
+    </section>
+
+    <section id="color-grading" class="py-20 bg-brand-card/40 border-y border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold text-brand-green uppercase tracking-widest block mb-2">Post-Production Mastery</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white">Interactive Color Grading Showcase</h2>
+                <p class="text-gray-400 text-sm mt-3">Click or drag the slider bar horizontally to compare flat LOG raw camera footage against final LUT graded visuals.</p>
+            </div>
+
+            <!-- Grade Preset Selector -->
+            <div class="flex justify-center items-center gap-3 mb-8">
+                <button onclick="changeGradeLook('teal-orange')" id="look-teal-orange" class="look-btn px-4 py-1.5 rounded-full text-xs font-bold border border-brand-green/40 bg-brand-green/20 text-brand-green">
+                    Teal &amp; Orange Grade
+                </button>
+                <button onclick="changeGradeLook('cyberpunk')" id="look-cyberpunk" class="look-btn px-4 py-1.5 rounded-full text-xs font-semibold border border-white/10 bg-black/40 text-gray-400 hover:text-white">
+                    Cyberpunk Neon
+                </button>
+                <button onclick="changeGradeLook('golden-hour')" id="look-golden-hour" class="look-btn px-4 py-1.5 rounded-full text-xs font-semibold border border-white/10 bg-black/40 text-gray-400 hover:text-white">
+                    Warm Commercial
+                </button>
+            </div>
+
+            <div class="max-w-4xl mx-auto glass-panel p-4 rounded-3xl border border-brand-green/30">
+                <div class="ba-container rounded-2xl h-[320px] sm:h-[460px] w-full" id="ba-slider">
+                    <!-- Graded / After Image -->
+                    <img id="graded-after-img" alt="Color Graded Final" class="absolute inset-0 w-full h-full object-cover" src="rt.png">
+                    <span class="absolute top-4 right-4 z-10 px-3 py-1 rounded-full bg-brand-green text-black text-xs font-bold shadow-lg">
+                        Final Color Graded
+                    </span>
+
+                    <!-- Raw LOG / Before Overlay -->
+                    <div class="ba-overlay" id="ba-overlay">
+                        <img id="graded-before-img" alt="Raw LOG Footage" class="absolute inset-0 w-full h-full object-cover" src="color_rt.png">
+                        <span class="absolute top-4 left-4 z-10 px-3 py-1 rounded-full bg-black/80 text-white text-xs font-bold border border-white/20">
+                            Raw S-LOG3 Flat Profile
+                        </span>
+                    </div>
+
+                    <!-- Draggable Handle Bar -->
+                    <div class="ba-handle" id="ba-handle">
+                        <div class="w-9 h-9 rounded-full bg-brand-green text-black flex items-center justify-center absolute top-1/2 -left-4 -translate-y-1/2 text-xs font-bold shadow-2xl border-2 border-black">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 flex flex-wrap items-center justify-between text-xs text-gray-400 px-2 gap-2">
+                    <span><i class="fa-solid fa-sliders text-brand-green mr-1"></i> DaVinci Resolve Studio &amp; Premiere Lumetri Color</span>
+                    <span>Rec.709 Standard • Custom Creative LUT Mapping</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="youtube" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold text-brand-green uppercase tracking-widest block mb-2">YouTube Channel</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-white">Watch My Latest Edits</h2>
+                <p class="text-gray-400 text-sm mt-3">Subscribe for cinematic edits, color grading breakdowns, and creative visual content.</p>
+            </div>
+
+            <div class="max-w-5xl mx-auto">
+                <a href="https://youtube.com/@deep_rola9191?si=Bx6tKdGkI52iXkpU" target="_blank" rel="noopener noreferrer" class="block glass-panel rounded-3xl border border-brand-green/30 overflow-hidden group hover:border-red-500/40 transition-all duration-300">
+                    <div class="relative aspect-video w-full bg-gradient-to-br from-red-900/30 via-black to-red-900/20 flex items-center justify-center">
+                        <div class="text-center space-y-4">
+                            <div class="w-20 h-20 mx-auto rounded-full bg-red-600 flex items-center justify-center shadow-2xl shadow-red-600/40 group-hover:scale-110 transition-transform">
+                                <i class="fa-brands fa-youtube text-white text-4xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-heading font-bold text-white">Deep C. Rola</h3>
+                            <p class="text-sm text-gray-400 max-w-md mx-auto">Video editing tutorials, cinematic edits &amp; creative breakdowns</p>
+                            <span class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-sm transition-colors">
+                                <i class="fa-solid fa-play text-xs"></i> Visit YouTube Channel
+                            </span>
+                        </div>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-red-600/80 text-white text-[10px] font-bold uppercase tracking-wider backdrop-blur-md">
+                            YouTube
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Experience Timeline -->
+                <div>
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-10 h-10 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center text-lg font-bold">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h2 class="text-2xl font-heading font-bold text-white">Experience Timeline</h2>
+                    </div>
+
+                    <div class="space-y-6 relative border-l-2 border-white/10 pl-6 ml-4">
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-green ring-4 ring-black"></div>
+                            <div class="glass-panel p-5 rounded-2xl border border-white/5 group-hover:border-brand-green/30 transition-all">
+                                <span class="text-xs text-brand-green font-semibold uppercase tracking-wider">Present</span>
+                                <h3 class="text-base font-bold text-white mt-1">Content Director</h3>
+                                <p class="text-xs text-gray-400 mt-1">Directing visual media campaigns, leading video editing workflows, and maintaining brand design guidelines.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-border ring-4 ring-black group-hover:bg-brand-green transition-colors"></div>
+                            <div class="glass-panel p-5 rounded-2xl border border-white/5 group-hover:border-brand-green/30 transition-all">
+                                <span class="text-xs text-gray-400 font-semibold uppercase tracking-wider">Professional Role</span>
+                                <h3 class="text-base font-bold text-white mt-1">Videographer</h3>
+                                <p class="text-xs text-gray-400 mt-1">Filming commercial clips, live events, brand stories, and social reels with multi-angle camera rigs.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-border ring-4 ring-black group-hover:bg-brand-green transition-colors"></div>
+                            <div class="glass-panel p-5 rounded-2xl border border-white/5 group-hover:border-brand-green/30 transition-all">
+                                <span class="text-xs text-gray-400 font-semibold uppercase tracking-wider">Professional Role</span>
+                                <h3 class="text-base font-bold text-white mt-1">Video Editor &amp; Graphic Designer</h3>
+                                <p class="text-xs text-gray-400 mt-1">Assembling raw footage, creating motion graphic lower thirds, high-CTR thumbnails, and social media posters.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education & Skill Matrix -->
+                <div class="space-y-10">
+                    <div>
+                        <div class="flex items-center gap-3 mb-8">
+                            <div class="w-10 h-10 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center text-lg font-bold">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <h2 class="text-2xl font-heading font-bold text-white">Education</h2>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="glass-panel p-5 rounded-2xl border border-white/5">
+                                <h3 class="text-base font-bold text-white">Bachelor of Arts in Visual Communication</h3>
+                                <p class="text-xs text-brand-green mt-1">University Graduate</p>
+                                <p class="text-xs text-gray-400 mt-2">Comprehensive training in visual storytelling, design principles, color theory, and digital communication.</p>
+                            </div>
+
+                            <div class="glass-panel p-5 rounded-2xl border border-white/5">
+                                <h3 class="text-base font-bold text-white">Multimedia &amp; Video Production Certification</h3>
+                                <p class="text-xs text-brand-green mt-1">Red and White Multimedia Education</p>
+                                <p class="text-xs text-gray-400 mt-2">Hands-on course covering video post-production, VFX, video editing software, and graphic design.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-heading font-bold text-white mb-4">Core Skill Distribution</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="text-gray-300">Video Editing &amp; Reels Production</span>
+                                    <span class="text-brand-green">95%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-brand-card">
+                                    <div class="h-2 rounded-full bg-brand-green" style="width: 95%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="text-gray-300">Color Grading &amp; Motion VFX</span>
+                                    <span class="text-brand-green">90%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-brand-card">
+                                    <div class="h-2 rounded-full bg-brand-green" style="width: 90%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="text-gray-300">Graphic &amp; Poster Design</span>
+                                    <span class="text-brand-green">88%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-brand-card">
+                                    <div class="h-2 rounded-full bg-brand-green" style="width: 88%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="text-gray-300">UI/UX App &amp; Web Prototyping</span>
+                                    <span class="text-brand-green">82%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-brand-card">
+                                    <div class="h-2 rounded-full bg-brand-green" style="width: 82%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-brand-card/50 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto glass-panel p-8 sm:p-12 rounded-3xl border border-brand-green/30 text-center relative overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-64 h-64 bg-brand-green/10 rounded-full blur-2xl"></div>
+
+                <span class="text-xs font-bold text-brand-green uppercase tracking-widest block mb-2">Let's Work Together</span>
+                <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-white mb-4">Have a Vision? Let's Create It.</h2>
+                <p class="text-gray-400 text-sm max-w-xl mx-auto mb-8">
+                    Available for freelance video editing, thumbnail design, graphic posters, and UI/UX projects. Reach out directly via call or email.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+                    <a href="mailto:roladeep2@gmail.com?subject=Project%20Inquiry" target="_self" class="p-4 rounded-2xl bg-black/40 border border-white/10 hover:border-brand-green/40 transition-all text-left group">
+                        <i class="fa-solid fa-envelope text-brand-green text-lg mb-2 block group-hover:scale-110 transition-transform"></i>
+                        <span class="text-[10px] text-gray-400 uppercase tracking-wider block">Email Address</span>
+                        <span class="text-xs font-bold text-white truncate block">roladeep2@gmail.com</span>
+                    </a>
+
+                    <button onclick="copyToClipboard('+916352004899', 'Phone Number')" class="p-4 rounded-2xl bg-black/40 border border-white/10 hover:border-brand-green/40 transition-all text-left group">
+                        <i class="fa-solid fa-phone text-brand-green text-lg mb-2 block group-hover:scale-110 transition-transform"></i>
+                        <span class="text-[10px] text-gray-400 uppercase tracking-wider block">Call / WhatsApp</span>
+                        <span class="text-xs font-bold text-white truncate block">+91 6352004899</span>
+                    </button>
+
+                    <div class="p-4 rounded-2xl bg-black/40 border border-white/10 text-left">
+                        <i class="fa-solid fa-location-dot text-brand-green text-lg mb-2 block"></i>
+                        <span class="text-[10px] text-gray-400 uppercase tracking-wider block">Location</span>
+                        <span class="text-xs font-bold text-white truncate block">Rajkot, Gujarat</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="mailto:roladeep2@gmail.com?subject=Project%20Inquiry%20-%20Deep%20C.%20Rola&body=Hi%20Deep%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_self" class="px-8 py-3.5 rounded-xl bg-brand-green text-black font-bold text-sm hover:bg-emerald-400 transition-all shadow-xl shadow-brand-green/20">
+                        Send Direct Email
+                    </a>
+                    <a href="https://www.instagram.com/rdedits_official?igsh=MWR3djhpMWVzMjhxaQ%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold text-sm hover:bg-white/20 transition-all border border-white/10">
+                        Instagram DM
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+                <p>© 2026 Deep C. Rola. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="https://www.instagram.com/rdedits_official?igsh=MWR3djhpMWVzMjhxaQ%3D%3D&amp;utm_source=qr" target="_blank" class="hover:text-brand-green transition-colors">Instagram</a>
+                    <a href="https://www.behance.net/gallery/248704929/social-media-post" target="_blank" class="hover:text-brand-green transition-colors">Behance</a>
+                    <a href="mailto:roladeep2@gmail.com?subject=Hello%20-%20Deep%20C.%20Rola" target="_self" class="hover:text-brand-green transition-colors">Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="add-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md hidden">
+        <div class="glass-panel w-full max-w-lg rounded-3xl p-6 border border-brand-green/30 relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeAddModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white text-lg">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h3 class="text-xl font-heading font-bold text-white mb-1">Add New Portfolio Asset</h3>
+            <p class="text-xs text-gray-400 mb-6">Upload or embed your video edit, poster design, or UI/UX case study.</p>
+
+            <form id="add-project-form" onsubmit="saveCustomProject(event)" class="space-y-4 text-xs">
+                <div>
+                    <label class="block text-gray-300 font-semibold mb-1">Project Title *</label>
+                    <input type="text" id="add-title" required="" placeholder="e.g. Cinematic Promo Reel 2026" class="w-full px-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white focus:outline-none focus:border-brand-green">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-gray-300 font-semibold mb-1">Category *</label>
+                        <select id="add-category" required="" class="w-full px-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white focus:outline-none focus:border-brand-green">
+                            <option value="video">Video Editing</option>
+                            <option value="graphics">Graphic Design</option>
+                            <option value="uiux">UI/UX Design</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-300 font-semibold mb-1">Tools Used</label>
+                        <input type="text" id="add-tools" placeholder="e.g. Premiere Pro, After Effects" class="w-full px-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white focus:outline-none focus:border-brand-green">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-gray-300 font-semibold mb-1">Upload Thumbnail Image</label>
+                    <input type="file" id="add-image-file" accept="image/*" onchange="handleImageUpload(event)" class="w-full px-3 py-2 rounded-xl bg-black/50 border border-white/10 text-gray-400 file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:text-xs file:bg-brand-green file:text-black font-semibold">
+                </div>
+
+                <div>
+                    <label class="block text-gray-300 font-semibold mb-1">OR Image URL (Optional)</label>
+                    <input type="url" id="add-image-url" placeholder="https://images.unsplash.com/..." class="w-full px-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white focus:outline-none focus:border-brand-green">
+                </div>
+
+                <div>
+                    <label class="block text-gray-300 font-semibold mb-1">Video Link (YouTube Embed / Vimeo / MP4)</label>
+                    <input type="url" id="add-video-url" placeholder="https://www.youtube.com/watch?v=..." class="w-full px-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white focus:outline-none focus:border-brand-green">
+                </div>
+
+                <div>
+                    <label class="block text-gray-300 font-semibold mb-1">Project Description</label>
+                    <textarea id="add-desc" rows="3" placeholder="Describe the edit breakdown, color grade, motion graphics, or UX concept..." class="w-full px-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white focus:outline-none focus:border-brand-green"></textarea>
+                </div>
+
+                <div class="pt-2 flex justify-end gap-3">
+                    <button type="button" onclick="closeAddModal()" class="px-5 py-2.5 rounded-xl bg-white/5 text-gray-300 font-semibold">Cancel</button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-brand-green text-black font-bold shadow-lg shadow-brand-green/20">Save Asset</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="view-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md hidden">
+        <div class="glass-panel w-full max-w-3xl rounded-3xl p-6 sm:p-8 border border-brand-green/30 relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeViewModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white text-lg z-20">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="view-modal-content">
+                <!-- Dynamically populated via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-6 right-6 z-50 px-5 py-3 rounded-2xl bg-brand-card border border-brand-green/50 text-white text-xs font-semibold shadow-2xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300">
+        <i class="fa-solid fa-circle-check text-brand-green text-base"></i>
+        <span id="toast-msg">Action completed!</span>
+    </div>
+
+    <script>
+        function getProfileSvgUrl() {
+            const svgString = `<svg xmlns="http://www.w3.org/2000/svg" width="500" height="600" viewBox="0 0 500 600"><defs><linearGradient id="studio-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ECEFF1"/><stop offset="100%" stop-color="#CFD8DC"/></linearGradient><linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E2A47"/><stop offset="100%" stop-color="#111827"/></linearGradient><linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E2A17E"/><stop offset="100%" stop-color="#C9815F"/></linearGradient></defs><rect width="500" height="600" fill="url(#studio-bg)"/><path d="M 60 600 C 90 420 160 380 250 380 C 340 380 410 420 440 600 Z" fill="url(#suit)"/><polygon points="210,380 250,470 290,380 270,360 230,360" fill="#FFFFFF"/><polygon points="240,400 250,470 260,400" fill="#E2E8F0"/><rect x="225" y="300" width="50" height="85" rx="10" fill="url(#skin)"/><ellipse cx="250" cy="235" rx="100" ry="115" fill="url(#skin)"/><path d="M 145 200 C 150 120 210 100 250 100 C 290 100 350 120 355 200 C 330 150 290 130 250 135 C 210 130 170 150 145 200 Z" fill="#2D1B13"/><path d="M 195 215 Q 215 210 230 215" stroke="#2D1B13" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M 270 215 Q 285 210 305 215" stroke="#2D1B13" stroke-width="5" fill="none" stroke-linecap="round"/><ellipse cx="212" cy="230" rx="10" ry="7" fill="#211510"/><ellipse cx="288" cy="230" rx="10" ry="7" fill="#211510"/><path d="M 242 230 L 250 265 L 240 268" stroke="#B87352" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M 225 285 Q 250 298 275 285" stroke="#9E5B3C" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="150" y="535" width="200" height="35" rx="10" fill="rgba(10,12,16,0.85)"/><text x="250" y="558" font-family="sans-serif" font-size="14" font-weight="bold" fill="#00FF66" text-anchor="middle">DEEP C. ROLA</text></svg>`;
+            return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svgString)}`;
+        }
+
+        async function generateAiPortrait() {
+            const btn = document.getElementById('ai-portrait-btn');
+            const heroImg = document.getElementById('profile-hero-img');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin text-xs"></i> Generating...`;
+            btn.disabled = true;
+
+            try {
+                const prompt = "A high quality professional studio portrait photograph of a young male video editor and visual creator named Deep, wearing a navy blue suit jacket over a white collared dress shirt, clean light grey background, centered framing, crisp studio lighting.";
+                const payload = { instances: [{ prompt: prompt }], parameters: { sampleCount: 1 } };
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict?key=${apiKey}`;
+                
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                const result = await response.json();
+                if (result.predictions && result.predictions.length > 0 && result.predictions[0].bytesBase64Encoded) {
+                    const imageUrl = `data:image/png;base64,${result.predictions[0].bytesBase64Encoded}`;
+                    heroImg.src = imageUrl;
+                    localStorage.setItem('deep_rola_profile_img', imageUrl);
+                    showToast('AI Studio Portrait generated and saved!');
+                } else {
+                    showToast('Could not generate portrait. Please select photo manually.');
+                }
+            } catch (err) {
+                console.error(err);
+                showToast('Failed to connect to AI generator. Try uploading photo.');
+            } finally {
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            }
+        }
+
+        function getGradedLookSvg(isGraded, look = 'teal-orange') {
+            let title = isGraded ? 'GRADED CINEMATIC LOOK' : 'RAW S-LOG3 FLAT FOOTAGE';
+            let sub = isGraded ? 'Teal & Orange Rec.709 Lumetri Mapping' : 'Desaturated Dynamic Range Capture';
+            let bg = isGraded ? '#003318' : '#232836';
+            let color = isGraded ? '#00FF66' : '#8899A6';
+
+            if (look === 'cyberpunk') {
+                title = isGraded ? 'CYBERPUNK NEON GRADE' : 'RAW S-LOG3 FLAT FOOTAGE';
+                sub = isGraded ? 'High Contrast Magenta & Neon Green Split' : 'Flat LOG Gamma Profile';
+                bg = isGraded ? '#2A0033' : '#232836';
+                color = isGraded ? '#FF00CC' : '#8899A6';
+            } else if (look === 'golden-hour') {
+                title = isGraded ? 'WARM COMMERCIAL GRADE' : 'RAW S-LOG3 FLAT FOOTAGE';
+                sub = isGraded ? 'Golden Skin Tones & Warm Highlights' : 'Unprocessed Flat Profile';
+                bg = isGraded ? '#332200' : '#232836';
+                color = isGraded ? '#FFB700' : '#8899A6';
+            }
+
+            const svgString = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600"><rect width="1200" height="600" fill="${bg}"/><circle cx="600" cy="300" r="180" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.15"/><text x="600" y="290" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle">${title}</text><text x="600" y="340" font-family="sans-serif" font-size="20" fill="${color}" text-anchor="middle">${sub}</text></svg>`;
+            return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svgString)}`;
+        }
+
+        function getSafeSvgDataUrl(title = 'Project Asset', sub = 'Visual Design', category = 'video') {
+            let bg = '#121620';
+            let accent = '#00FF66';
+            if (category === 'graphics') {
+                bg = '#181E2C';
+                accent = '#3B82F6';
+            } else if (category === 'uiux') {
+                bg = '#1E1B2E';
+                accent = '#EC4899';
+            }
+            const cleanTitle = title.length > 25 ? title.substring(0, 22) + '...' : title;
+            const cleanSub = sub.length > 30 ? sub.substring(0, 27) + '...' : sub;
+            const svgString = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450"><rect width="800" height="450" fill="${bg}"/><circle cx="400" cy="225" r="120" fill="none" stroke="${accent}" stroke-width="2" opacity="0.2"/><text x="400" y="220" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">${cleanTitle}</text><text x="400" y="260" font-family="sans-serif" font-size="16" fill="${accent}" text-anchor="middle">${cleanSub}</text></svg>`;
+            return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svgString)}`;
+        }
+
+        /* Default Initial Portfolio Items */
+        const defaultProjects = [
+            {
+                id: 'p1',
+                title: 'Cyberpunk Motion Graphics & Reel Edit',
+                category: 'video',
+                tools: 'After Effects, Premiere Pro',
+                image: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80',
+                videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                description: 'Fast-paced promo video utilizing kinetic typography, glitch transitions, multi-layer SFX, and heavy neon color grading.'
+            },
+            {
+                id: 'p2',
+                title: 'E-Commerce Fashion App (UI/UX Case Study)',
+                category: 'uiux',
+                tools: 'Figma, Mobile Design',
+                image: 'https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=800&q=80',
+                description: 'Mobile UI redesign aimed at simplifying product search navigation and decreasing checkout friction.',
+                caseStudy: {
+                    problem: 'Users suffered drop-offs due to overcrowded filters and multi-step payment screens.',
+                    wireframe: 'https://images.unsplash.com/photo-1618761714954-0b8cd0026356?auto=format&fit=crop&w=800&q=80',
+                    solution: 'Implemented 1-tap add to cart, visual category grids, and dark-mode high-contrast UI tokens.'
+                }
+            },
+            {
+                id: 'p3',
+                title: 'Social Media Brand Poster Series',
+                category: 'graphics',
+                tools: 'Photoshop, Illustrator',
+                image: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80',
+                description: 'High-engagement promotional posters built for Instagram campaigns featuring bold custom typography.',
+                behanceUrl: 'https://www.behance.net/gallery/248704929/social-media-post'
+            },
+            {
+                id: 'p4',
+                title: 'High-CTR YouTube Gaming Thumbnails',
+                category: 'graphics',
+                tools: 'Photoshop, CapCut Pro',
+                image: 'https://images.unsplash.com/photo-1616469829941-c7200edec809?auto=format&fit=crop&w=800&q=80',
+                description: 'Vibrant thumbnail graphics designed with glowing neon character cutouts and bold contrast text.'
+            },
+            {
+                id: 'p5',
+                title: 'Cinematic Travel Vlog Color Grade',
+                category: 'video',
+                tools: 'Premiere Pro, DaVinci Resolve',
+                image: 'coloredit.png',
+                videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+                description: 'Preserved natural skin tones while introducing cinematic teal-and-orange contrast for aerial landscape footage.'
+            },
+            {
+                id: 'p6',
+                title: 'SaaS Analytics Dashboard (UI/UX)',
+                category: 'uiux',
+                tools: 'Figma, Web App UI',
+                image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+                description: 'Dark-themed web application dashboard with real-time interactive metric charts and modular layout widgets.',
+                caseStudy: {
+                    problem: 'Original metrics layout was cluttered on laptop displays and lacked visual hierarchy.',
+                    wireframe: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80',
+                    solution: 'Organized data into modular drag-and-drop cards with sleek green indicator accents.'
+                }
+            }
+        ];
+
+        let projects = [];
+        let tempBase64Image = '';
+        let currentGradeLook = 'teal-orange';
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedProfile = localStorage.getItem('deep_rola_profile_img');
+            const heroImg = document.getElementById('profile-hero-img');
+            if (savedProfile) {
+                heroImg.src = savedProfile;
+            } else {
+                heroImg.src = 'profile.jfif';
+            }
+
+            updateColorGradingImages();
+
+            // Load saved projects or defaults
+            const stored = localStorage.getItem('deep_rola_portfolio');
+            if (stored) {
+                try {
+                    projects = JSON.parse(stored);
+                } catch(e) {
+                    projects = defaultProjects;
+                }
+            } else {
+                projects = defaultProjects;
+            }
+
+            renderPortfolio('all');
+            initColorGradingSlider();
+        });
+
+        function renderPortfolio(filterCategory = 'all') {
+            const grid = document.getElementById('portfolio-grid');
+            grid.innerHTML = '';
+
+            // Active Filter Buttons Highlight
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-green', 'text-black');
+                btn.classList.add('text-gray-400');
+            });
+
+            const activeBtn = document.getElementById(`btn-${filterCategory}`);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-brand-green', 'text-black');
+                activeBtn.classList.remove('text-gray-400');
+            }
+
+            const filtered = filterCategory === 'all' 
+                ? projects 
+                : projects.filter(item => item.category === filterCategory);
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full py-12 text-center text-gray-500 text-sm">
+                        <i class="fa-solid fa-folder-open text-3xl mb-2 block"></i>
+                        No projects found in this category yet.
+                    </div>
+                `;
+                return;
+            }
+
+            filtered.forEach(item => {
+                let badgeCategory = 'Video Edit';
+                let badgeIcon = 'fa-film';
+                
+                if(item.category === 'graphics') {
+                    badgeCategory = 'Graphic Design';
+                    badgeIcon = 'fa-palette';
+                } else if(item.category === 'uiux') {
+                    badgeCategory = 'UI/UX Case Study';
+                    badgeIcon = 'fa-mobile-screen';
+                }
+
+                const fallbackSvg = getSafeSvgDataUrl(item.title, item.tools, item.category);
+
+                const card = document.createElement('div');
+                card.className = 'glass-panel rounded-2xl border border-white/5 overflow-hidden hover:border-brand-green/40 transition-all duration-300 group flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <!-- Card Media Box -->
+                        <div class="relative aspect-video bg-black/60 overflow-hidden cursor-pointer" onclick="viewProjectDetails('${item.id}')">
+                            <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='${fallbackSvg}';">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                                <span class="px-4 py-2 rounded-xl bg-brand-green text-black font-bold text-xs flex items-center gap-1.5 shadow-lg">
+                                    <i class="fa-solid fa-eye"></i> View Asset
+                                </span>
+                            </div>
+
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-black/70 backdrop-blur-md text-[10px] text-brand-green border border-brand-green/30 font-semibold uppercase tracking-wider flex items-center gap-1">
+                                <i class="fa-solid ${badgeIcon}"></i> ${badgeCategory}
+                            </span>
+                        </div>
+
+                        <!-- Card Info -->
+                        <div class="p-5">
+                            <h3 class="font-heading font-bold text-white text-base leading-snug group-hover:text-brand-green transition-colors">${item.title}</h3>
+                            <p class="text-xs text-gray-400 mt-2 line-clamp-2">${item.description}</p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 pb-5 pt-0 flex items-center justify-between border-t border-white/5 mt-2 pt-3 text-xs text-gray-400">
+                        <span class="text-[11px] font-semibold text-gray-300 truncate max-w-[180px]"><i class="fa-solid fa-wrench text-brand-green mr-1"></i> ${item.tools}</span>
+                        <button onclick="viewProjectDetails('${item.id}')" class="text-brand-green font-bold text-xs hover:underline flex items-center gap-1">
+                            Details <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function updateColorGradingImages() {
+            const afterImg = document.getElementById('graded-after-img');
+            afterImg.src = 'rt.png';
+            document.getElementById('graded-before-img').src = 'color_rt.png';
+        }
+        }
+
+        function changeGradeLook(look) {
+            currentGradeLook = look;
+            document.querySelectorAll('.look-btn').forEach(btn => {
+                btn.className = 'look-btn px-4 py-1.5 rounded-full text-xs font-semibold border border-white/10 bg-black/40 text-gray-400 hover:text-white';
+            });
+            const activeBtn = document.getElementById(`look-${look}`);
+            if (activeBtn) {
+                activeBtn.className = 'look-btn px-4 py-1.5 rounded-full text-xs font-bold border border-brand-green/40 bg-brand-green/20 text-brand-green';
+            }
+            updateColorGradingImages();
+        }
+
+        function initColorGradingSlider() {
+            const container = document.getElementById('ba-slider');
+            const overlay = document.getElementById('ba-overlay');
+            const handle = document.getElementById('ba-handle');
+            let isDragging = false;
+
+            function moveSlider(x) {
+                const rect = container.getBoundingClientRect();
+                let position = x - rect.left;
+                if (position < 0) position = 0;
+                if (position > rect.width) position = rect.width;
+                const percentage = (position / rect.width) * 100;
+                overlay.style.width = percentage + '%';
+                handle.style.left = percentage + '%';
+            }
+
+            container.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                moveSlider(e.clientX);
+            });
+            window.addEventListener('mouseup', () => isDragging = false);
+            window.addEventListener('mousemove', (e) => {
+                if (!isDragging) return;
+                moveSlider(e.clientX);
+            });
+
+            container.addEventListener('touchstart', (e) => {
+                isDragging = true;
+                moveSlider(e.touches[0].clientX);
+            });
+            window.addEventListener('touchend', () => isDragging = false);
+            container.addEventListener('touchmove', (e) => {
+                if (!isDragging) return;
+                moveSlider(e.touches[0].clientX);
+            });
+        }
+
+        function handleImageUpload(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    tempBase64Image = evt.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function uploadHeroPhoto(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    const base64Photo = evt.target.result;
+                    document.getElementById('profile-hero-img').src = base64Photo;
+                    localStorage.setItem('deep_rola_profile_img', base64Photo);
+                    showToast('Profile photo updated successfully!');
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function saveCustomProject(e) {
+            e.preventDefault();
+            const title = document.getElementById('add-title').value;
+            const category = document.getElementById('add-category').value;
+            const tools = document.getElementById('add-tools').value || 'Adobe Creative Suite';
+            let image = document.getElementById('add-image-url').value;
+            const videoUrl = document.getElementById('add-video-url').value;
+            const desc = document.getElementById('add-desc').value;
+
+            if (tempBase64Image) {
+                image = tempBase64Image;
+            } else if (!image || image.trim() === '') {
+                image = getSafeSvgDataUrl(title, tools, category);
+            }
+
+            const newObj = {
+                id: 'p_' + Date.now(),
+                title: title,
+                category: category,
+                tools: tools,
+                image: image,
+                videoUrl: videoUrl,
+                description: desc
+            };
+
+            projects.unshift(newObj);
+            localStorage.setItem('deep_rola_portfolio', JSON.stringify(projects));
+            
+            tempBase64Image = '';
+            document.getElementById('add-project-form').reset();
+            closeAddModal();
+            renderPortfolio('all');
+            showToast('Asset successfully added to portfolio!');
+        }
+
+        function viewProjectDetails(id) {
+            const item = projects.find(p => p.id === id);
+            if (!item) return;
+
+            const modal = document.getElementById('view-modal');
+            const container = document.getElementById('view-modal-content');
+            const fallbackSvg = getSafeSvgDataUrl(item.title, item.tools, item.category);
+
+            let mediaHtml = `<img src="${item.image}" alt="${item.title}" class="w-full h-auto rounded-2xl object-cover max-h-[420px]" onerror="this.onerror=null; this.src='${fallbackSvg}';">`;
+
+            if (item.videoUrl) {
+                let embedUrl = item.videoUrl;
+                if (embedUrl.includes('youtube.com/watch') || embedUrl.includes('youtu.be')) {
+                    let videoId = '';
+                    if (embedUrl.includes('v=')) {
+                        videoId = embedUrl.split('v=')[1].split('&')[0];
+                    } else if (embedUrl.includes('youtu.be/')) {
+                        videoId = embedUrl.split('youtu.be/')[1].split('?')[0];
+                    }
+                    if (videoId) embedUrl = `https://www.youtube.com/embed/${videoId}`;
+                }
+
+                mediaHtml = `
+                    <div class="relative aspect-video rounded-2xl overflow-hidden bg-black border border-white/10">
+                        <iframe class="w-full h-full" src="${embedUrl}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                `;
+            }
+
+            let caseStudyHtml = '';
+            if (item.caseStudy) {
+                const wfFallback = getSafeSvgDataUrl('UX Wireframe Layout', 'Figma Blueprint', 'uiux');
+                caseStudyHtml = `
+                    <div class="mt-6 p-5 rounded-2xl bg-white/5 border border-white/10 space-y-4 text-xs">
+                        <h4 class="font-bold text-brand-green text-sm uppercase tracking-wider flex items-center gap-2">
+                            <i class="fa-solid fa-layer-group"></i> UI/UX Case Study Breakdown
+                        </h4>
+                        <div>
+                            <span class="text-gray-400 font-semibold block mb-1">Challenge & User Goal:</span>
+                            <p class="text-gray-200 leading-relaxed">${item.caseStudy.problem}</p>
+                        </div>
+                        <div>
+                            <span class="text-gray-400 font-semibold block mb-1">Wireframe & Layout Prototype:</span>
+                            <img src="${item.caseStudy.wireframe}" class="w-full h-44 object-cover rounded-xl border border-white/10" onerror="this.onerror=null; this.src='${wfFallback}';">
+                        </div>
+                        <div>
+                            <span class="text-gray-400 font-semibold block mb-1">Design Solution & Impact:</span>
+                            <p class="text-gray-200 leading-relaxed">${item.caseStudy.solution}</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            let externalBtn = '';
+            if (item.behanceUrl) {
+                externalBtn = `<a href="${item.behanceUrl}" target="_blank" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center gap-2 transition-colors"><i class="fa-brands fa-behance"></i> View Behance Post</a>`;
+            }
+
+            container.innerHTML = `
+                <div class="space-y-4">
+                    <div>
+                        <span class="text-xs font-semibold text-brand-green uppercase tracking-wider">${item.category} • ${item.tools}</span>
+                        <h3 class="text-2xl font-heading font-bold text-white mt-1">${item.title}</h3>
+                    </div>
+
+                    ${mediaHtml}
+
+                    <p class="text-xs text-gray-300 leading-relaxed">${item.description}</p>
+
+                    ${caseStudyHtml}
+
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                        ${externalBtn}
+                        <button onclick="closeViewModal()" class="px-5 py-2 rounded-xl bg-brand-green text-black font-bold text-xs ml-auto hover:bg-emerald-400 transition-colors">
+                            Close Preview
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+        }
+
+        function openAddModal() {
+            document.getElementById('add-modal').classList.remove('hidden');
+        }
+
+        function closeAddModal() {
+            document.getElementById('add-modal').classList.add('hidden');
+        }
+
+        function closeViewModal() {
+            document.getElementById('view-modal').classList.add('hidden');
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function copyToClipboard(text, label) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showToast(`${label} copied to clipboard!`);
+                }).catch(() => {
+                    fallbackCopy(text, label);
+                });
+            } else {
+                fallbackCopy(text, label);
+            }
+        }
+
+        function fallbackCopy(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(`${label} copied to clipboard!`);
+        }
+
+        function downloadPortfolioZip() {
+            if (typeof JSZip === 'undefined') {
+                showToast('Preparing ZIP library... please try again in a moment.');
+                return;
+            }
+            const zip = new JSZip();
+            const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            zip.file("index.html", htmlContent);
+            zip.file("README.txt", "Deep C. Rola - Visual Content Creator Portfolio Website\n\nHow to use:\n1. Extract this ZIP archive.\n2. Open index.html directly in any browser (Chrome, Edge, Safari, Firefox).\n3. To publish online for free, upload index.html to Netlify, Vercel, or GitHub Pages.");
+            
+            zip.generateAsync({ type: "blob" }).then(function (blob) {
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = "Deep_C_Rola_Portfolio.zip";
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                showToast('Portfolio ZIP downloaded successfully!');
+            }).catch(function (err) {
+                console.error(err);
+                showToast('Generating HTML fallback download...');
+                downloadHtmlDirect();
+            });
+        }
+
+        function downloadHtmlDirect() {
+            const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: "text/html" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "index.html";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').innerText = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+    </script>
+
+</body></html>
